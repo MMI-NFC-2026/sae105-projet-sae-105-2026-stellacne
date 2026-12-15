@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tripleaf – Pour un tourisme plus vert</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Orelega+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  /En-tête/
+  <header class="entete">
+    <a href="index.html">
+      <img class="entete__logo" src="images/logo-tripleaf.svg" alt="Tripleaf, retour à l'accueil" width="107"
+        height="107">
+    </a>
+    <div class="entete__droite">
+      <p><a href="index.html">FR</a> | <a href="en/index.html">EN</a></p>
+      <button class="burger" popovertarget="menu" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  /Menu (popover)/
+  <nav id="menu" popover aria-label="Menu principal">
+    <div class="menu__entete">
+      <a href="index.html">
+        <img src="images/logo-tripleaf.svg" alt="Tripleaf, retour à l'accueil" width="107" height="107">
+      </a>
+      <button class="menu__fermer" popovertarget="menu" popovertargetaction="hide"
+        aria-label="Fermer le menu">✕</button>
+    </div>
+
+    <h2 class="menu__rubrique">Comprendre</h2>
+    <ul class="menu__liens">
+      <li><a href="surtourisme.html">Le surtourisme actuel face aux premiers congés payés</a></li>
+      <li><a href="industrie-saturation.html">Une industrie de saturation</a></li>
+      <li><a href="leurres-durable.html">Les leurres du tourisme durable</a></li>
+    </ul>
+
+    <h2 class="menu__rubrique">Explorer & agir</h2> 
+    <ul class="menu__liens">
+      <li><a href="tati.html">De 1953 à aujourd'hui, ce que Tati nous révèle sur nos vacances</a></li>
+      <li><a href="knafou.html">Le témoignage du géographe Rémy Knafou</a></li>
+      <li><a href="frise.html">Frise chronologique</a></li>
+      <li><a href="films-series.html">Films et séries corrélés</a></li>
+      <li><a href="glossaire.html">Glossaire</a></li>
+    </ul>
+
+    <h2 class="menu__rubrique">À propos</h2>
+    <ul class="menu__liens">
+      <li><a href="projet.html">Projet</a></li>
+      <li><a href="contact.html">Formulaire de contact</a></li>
+      <li><a href="autres-projets.html">Autres projets</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    /Accroche/
+    <section class="hero">
+      <div class="hero__texte">
+        <p class="hero__sujet">L'essor du tourisme : des origines aux enjeux actuels.</p>
+        <h1 class="hero__titre">Pour un tourisme plus vert.</h1>
+        <p>Un regard depuis le futur sur l'histoire du tourisme, de ses origines aux enjeux d'aujourd'hui.</p>
+      </div>
+      <img src="images/collage-monuments.jpg" alt="Collage de monuments et de lieux touristiques du monde" width="393"
+        height="210">
+    </section>
+
+    /Introduction/
+    <section class="intro">
+      <p class="pastille">Introduction</p>
+      <h2>Définition du concept de Futur Antérieur</h2>
+      <p>Le concept de "Futur Antérieur" explore la manière dont l'avenir a été imaginé. 
+        Cela revient à questionner les imaginaires d'hier pour comprendre la réalité d'aujourd'hui.
+        Comment les vacances se sont-elles progressivement transformées en une industrie de saturation, 
+        et en quoi le numérique devient-il le conservatoire de nos paysages menacés ?</p>
+    </section>
+
+    /À la une/
+    <section class="une">
+      <h2>À la une</h2>
+
+      <article class="carte">
+        <img src="images/surtourisme.jpg" alt="Photographie en noir et blanc de vacanciers" width="393" height="220">
+        <div class="carte__texte">
+          <h3>Le surtourisme actuel face aux premiers congés payés</h3>
+          <p>Découvrez comment les vacances se sont progressivement  transformées en surtourisme.</p>
+          <a class="carte__lien" href="surtourisme.html">Lire l'article</a>
+        </div>
+      </article>
+
+      <article class="carte">
+        <img src="images/industrie-saturation.jpg" alt="Plage bondée de touristes" width="393" height="220">
+        <div class="carte__texte">
+          <h3>Une industrie de saturation</h3>
+          <p>Vols low-cost et séjours express, comment le commerce moderne a changé notre façon de voyager au quotidien.</p>
+          <a class="carte__lien" href="industrie-saturation.html">Lire l'article</a>
+        </div>
+      </article>
+
+      <article class="carte">
+        <img src="images/leurres-durable.jpg" alt="Illustration du tourisme durable" width="393" height="220">
+        <div class="carte__texte">
+          <h3>Les leurres du tourisme durable</h3>
+          <p>Faux labels et belles promesses masquent souvent la réalité du tourisme durable. Apprenez à repérer les pièges.</p>
+          <a class="carte__lien" href="leurres-durable.html">Lire l'article</a>
+        </div>
+      </article>
+
+      <article class="carte">
+        <img src="images/tati.jpg" alt="Affiche du film Les Vacances de Monsieur Hulot" width="393" height="220">
+        <div class="carte__texte">
+          <h3>De 1953 à aujourd'hui, ce que Tati nous révèle sur nos vacances</h3>
+          <p>Un contraste troublant entre les premières vacances de 1953 et le tourisme actuel.</p>
+          <a class="carte__lien" href="tati.html">Lire l'article</a>
+        </div>
+      </article>
+
+      <article class="carte">
+        <img src="images/knafou.jpg" alt="Couverture du livre de Rémy Knafou" width="393" height="220">
+        <div class="carte__texte">
+          <h3>Le témoignage du géographe Rémy Knafou</h3>
+          <p>L'expert Rémy Knafou explique simplement ce qui ne va plus dans le tourisme et propose des idées claires pour demain.</p>
+          <a class="carte__lien" href="knafou.html">Lire l'article</a>
+        </div>
+      </article>
+    </section>
+
+    /Contact/
+    <section class="contact">
+      <p class="pastille">Contact</p>
+      <h2>Écrivez-nous !</h2>
+      <p>Une question, une suggestion d'article ou une idée pour voyager autrement ? Laissez-nous un message, nous
+        vous répondrons dès que possible.</p>
+
+      <form action="#" method="post">
+        <label for="prenom-nom">Prénom et nom *</label>
+        <input type="text" id="prenom-nom" name="prenom-nom" placeholder="ex : Louise Dupont" required>
+
+        <label for="email">Adresse e-mail *</label>
+        <input type="email" id="email" name="email" placeholder="ex : louise@exemple.fr" required>
+
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+
+        <button type="submit">Envoyer le message</button>
+        <p class="contact__note">*Champs obligatoires</p>
+      </form>
+    </section>
+
+  </main>
+
+  /Pied de page/
+  <footer class="pied">
+    <ul>
+      <li><a href="surtourisme.html">Comprendre</a></li>
+      <li><a href="tati.html">Explorer & agir</a></li>
+      <li><a href="projet.html">À propos</a></li>
+    </ul>
+
+    <p class="pied__titre">Suivez-nous !</p>
+    <ul>
+      <li><a href="#">@trip.leaf</a></li>
+      <li><a href="#">@trip.leaf</a></li>
+    </ul>
+
+    <p class="pied__coordonnees">Coordonnées à copier depuis la maquette Figma.</p>
+  </footer>
+
+</body>
+
+</html>

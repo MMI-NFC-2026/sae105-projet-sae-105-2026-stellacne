@@ -1,7 +1,7 @@
 # Projet individuel — Futur antérieur
 
-- **Nom** :
-- **Groupe** :
+- **Nom** : CRENE
+- **Groupe** : Stella
 - **URL du site** :
 - **URL du dépôt** :
 - **URL Figma** :
