@@ -17,3 +17,23 @@
   gap: 8px;
   text-decoration: none;
 }
+.pied {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pied__liens,
+.pied__reseaux {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pied__titre,
+.pied__coordonnees {
+  margin: 0;
+}
