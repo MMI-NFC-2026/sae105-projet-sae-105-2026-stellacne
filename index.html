@@ -9,12 +9,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Orelega+One&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  /En-tête/
+  <!-- En-tête -->
   <header class="entete">
     <a href="index.html">
       <img class="entete__logo" src="Icônes/Logo Trip Leaf.svg" alt="Trip Leaf, retour à l'accueil" width="107"
@@ -30,7 +30,7 @@
     </div>
   </header>
 
-  /Menu (popover)/
+  <!-- Menu (popover) -->
   <nav id="menu" popover aria-label="Menu principal">
     <div class="menu__entete">
       <a href="index.html">
@@ -66,18 +66,16 @@
 
   <main>
 
-    /Accroche/
+    <!-- Accroche -->
     <section class="hero">
       <div class="hero__texte">
         <p class="hero__sujet">L'essor du tourisme : des origines aux enjeux actuels.</p>
         <h1 class="hero__titre">Pour un tourisme plus vert.</h1>
         <p>Un regard depuis le futur sur l'histoire du tourisme, de ses origines aux enjeux d'aujourd'hui.</p>
       </div>
-      <img src="images/collage-monuments.jpg" alt="Collage de monuments et de lieux touristiques du monde" width="393"
-        height="210">
     </section>
 
-    /Introduction/
+    <!-- Introduction -->
     <section class="intro">
       <p class="pastille">Introduction</p>
       <h2>Définition du concept de Futur Antérieur</h2>
@@ -87,12 +85,11 @@
         et en quoi le numérique devient-il le conservatoire de nos paysages menacés ?</p>
     </section>
 
-    /À la une/
+    <!-- À la une -->
     <section class="une">
       <h2>À la une</h2>
 
       <article class="carte">
-        <img src="images/surtourisme.jpg" alt="Photographie en noir et blanc de vacanciers" width="393" height="220">
         <div class="carte__texte">
           <h3>Le surtourisme actuel face aux premiers congés payés</h3>
           <p>Découvrez comment les vacances se sont progressivement  transformées en surtourisme.</p>
@@ -101,7 +98,6 @@
       </article>
 
       <article class="carte">
-        <img src="images/industrie-saturation.jpg" alt="Plage bondée de touristes" width="393" height="220">
         <div class="carte__texte">
           <h3>Une industrie de saturation</h3>
           <p>Vols low-cost et séjours express, comment le commerce moderne a changé notre façon de voyager au quotidien.</p>
@@ -110,7 +106,6 @@
       </article>
 
       <article class="carte">
-        <img src="images/leurres-durable.jpg" alt="Illustration du tourisme durable" width="393" height="220">
         <div class="carte__texte">
           <h3>Les leurres du tourisme durable</h3>
           <p>Faux labels et belles promesses masquent souvent la réalité du tourisme durable. Apprenez à repérer les pièges.</p>
@@ -119,7 +114,6 @@
       </article>
 
       <article class="carte">
-        <img src="images/tati.jpg" alt="Affiche du film Les Vacances de Monsieur Hulot" width="393" height="220">
         <div class="carte__texte">
           <h3>De 1953 à aujourd'hui, ce que Tati nous révèle sur nos vacances</h3>
           <p>Un contraste troublant entre les premières vacances de 1953 et le tourisme actuel.</p>
@@ -128,7 +122,6 @@
       </article>
 
       <article class="carte">
-        <img src="images/knafou.jpg" alt="Couverture du livre de Rémy Knafou" width="393" height="220">
         <div class="carte__texte">
           <h3>Le témoignage du géographe Rémy Knafou</h3>
           <p>L'expert Rémy Knafou explique simplement ce qui ne va plus dans le tourisme et propose des idées claires pour demain.</p>
@@ -137,7 +130,7 @@
       </article>
     </section>
 
-    /Contact/
+    <!-- Contact -->
     <section class="contact">
       <p class="pastille">Contact</p>
       <h2>Écrivez-nous !</h2>
@@ -161,7 +154,7 @@
 
   </main>
 
-  /Pied de page/
+  <!-- Pied de page -->
   <footer class="pied">
     <ul>
       <li><a href="surtourisme.html">Comprendre</a></li>
@@ -170,12 +163,25 @@
     </ul>
 
     <p class="pied__titre">Suivez-nous !</p>
-    <ul>
-      <li><a href="#">@trip.leaf</a></li>
-      <li><a href="#">@trip.leaf</a></li>
+    <ul class="pied__reseaux">
+      <li>
+        <a href="#" aria-label="Instagram">
+          <img src="Icônes/Logo insta.svg" alt="" width="25" height="24">
+          <span>@trip.leaf</span>
+        </a>
+      </li>
+      <li>
+        <a href="#" aria-label="Facebook">
+          <img src="Icônes/Logo facebook.svg" alt="" width="25" height="25">
+          <span>@trip.leaf</span>
+        </a>
+      </li>
     </ul>
 
-    <p class="pied__coordonnees">Coordonnées à copier depuis la maquette Figma.</p>
+    <p class="pied__coordonnees">Stella CRENE A2
+      stella.crene@edu.univ-fcomte.fr
+      Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département 
+      MMI de Montbéliard.</p>
   </footer>
 
 </body>
